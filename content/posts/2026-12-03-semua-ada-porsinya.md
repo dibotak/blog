@@ -6,7 +6,7 @@ Mulai dari perasaan, keadaan, sampai ruang hidup.
 Tentang gelembung, juga dengan keseimbangannya.
 Ketika yang berlebih itu tidak baik, begitupun saat kurang.
 Itulah kenapa ada kata "kecukupan" dalam hidup ini.
-Supaya takarannya tetap seimbang.
+Supaya takarannya tetap seimbang.<!--more-->
 
 Disini aku berpikir soal keseimbangan, gimana kesinambungan antara seimbangnya sepeda - sampai gelembung.
 Sepeda seimbang karena stangnya bisa dibelokin, jadi ketika miring ke kiri, stang dibelokin sedikit ke kiri dan dikasih dorongan supaya bangkit dari miring itu. begitupun ketika miring ke kanan.
