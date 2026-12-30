@@ -1,5 +1,5 @@
 ---
-title: Semua Ada Porsinya
+title: Tahun ini Tidak Ada Rute yang Selesai
 date: 2026-12-30T16:00:00.000Z
 ---
 Ada 3 event lari yang aku ikutin pada tahun ini, pertama Coast to Coast kategori 100k, Merbabu SkyRace 50k, dan Borobudur Marathon 42k. Dari kesemua event itu, gaada yang finish. CTC nyerah di cut-off point pertama, MSR over COP terakhir, Bormar stop lebih cepet, black flag.<!--more-->
