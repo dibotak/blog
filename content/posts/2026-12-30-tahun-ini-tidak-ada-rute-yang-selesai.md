@@ -1,5 +1,3 @@
-
-
 ---
 title: Semua Ada Porsinya
 date: 2026-12-30T16:00:00.000Z
